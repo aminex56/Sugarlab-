@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SigarLab | لوازم الحلويات</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    direction:rtl;
+    background:#fff8f3;
+}
+
+/* Header */
+header{
+    background:#e67e22;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#d35400;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Layout */
+.container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+/* Product Card */
+.card{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+button{
+    background:#e67e22;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ca6f1e;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#333;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>SigarLab</h1>
+<p>كل ما تحتاجه لصناعة الحلويات 🍰</p>
+</header>
+
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#">المنتجات</a>
+<a href="#">اتصل بنا</a>
+</nav>
+
+<section class="container">
+
+<div class="card">
+<img src="https://via.placeholder.com/250" alt="">
+<h3>قالب كيك سيليكون</h3>
+<p>السعر: 1200 دج</p>
+<button onclick="order()">اطلب الآن</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250" alt="">
+<h3>ألوان غذائية</h3>
+<p>السعر: 500 دج</p>
+<button onclick="order()">اطلب الآن</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250" alt="">
+<h3>أدوات تزيين الكيك</h3>
+<p>السعر: 800 دج</p>
+<button onclick="order()">اطلب الآن</button>
+</div>
+
+</section>
+
+<footer>
+© 2026 SigarLab
+</footer>
+
+<script>
+function order(){
+    window.open("https://wa.me/213XXXXXXXXX","_blank");
+}
+</script>
+
+</body>
+</html>
